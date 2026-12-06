@@ -1,0 +1,5 @@
+name: "install-third-party-skills-on-muse-ai"
+title: "Install Third-Party Skills on muse.ai"
+description: "For muse.ai only. Installs or updates third-party Agent Skills on muse.ai by cloning the source repository, pinning a version, and linking files into custom-skills instead of copying them."
+category: "Work and knowledge"
+include_in_prompt: false
